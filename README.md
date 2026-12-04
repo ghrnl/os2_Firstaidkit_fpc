@@ -8,7 +8,7 @@ FPC 3.2.2
 Fixes for various units.
 
 # Credits
-To the FPC team
+To the FPC team, in particular Tomas Hajny, the OS/2 maintainer of fpc, for comments, corrections and compliments, whatever was/is appropriate.
 
 # Status  
 Somewhat Work In Progress
